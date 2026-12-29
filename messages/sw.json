@@ -1,0 +1,205 @@
+{
+  "nav": {
+    "home": "Nyumbani",
+    "services": "Huduma",
+    "inventory": "Bidhaa",
+    "gallery": "Picha",
+    "contact": "Wasiliana",
+    "book": "Weka hafla",
+    "call": "Piga simu",
+    "whatsapp": "WhatsApp"
+  },
+  "langPopup": {
+    "title": "Choose your language",
+    "subtitle": "Chagua lugha yako",
+    "english": "English",
+    "swahili": "Kiswahili"
+  },
+  "hero": {
+    "eyebrow": "ComnKash Events Limited · Kenya · Kote nchini",
+    "headline": "Hafla yako. Imeandaliwa kikamilifu. Kote Kenya.",
+    "subline": "Harusi, siku za kuzaliwa, hafla za kampuni, mahafali, na ruracio. Kupanga, mapambo, hema, viti, meza, na vitambaa vyote kwa timu moja, hufika na kuwekwa kabla hujafika.",
+    "ctaBook": "Weka kwa WhatsApp",
+    "ctaWork": "Tazama kazi",
+    "trust1": "Harusi",
+    "trust2": "Siku za kuzaliwa",
+    "trust3": "Kampuni",
+    "trust4": "Ruracio",
+    "trust5": "Mapambo na Kukodisha"
+  },
+  "services": {
+    "title": "Tunachokileta.",
+    "subtitle": "Timu moja. Kila kitu. Hafla yako, imefanywa vizuri.",
+    "viewAll": "Tazama huduma zote",
+    "bookThis": "Weka hii kwa WhatsApp",
+    "weddings": {
+      "name": "Harusi",
+      "desc": "Kupanga kamili, mapambo, hema, viti, na meza kwa siku kuu. Kila kitu hufika pamoja na kuwekwa kabla ya wageni kuingia."
+    },
+    "birthdays": {
+      "name": "Siku za Kuzaliwa",
+      "desc": "Mpangilio, mapambo, viti, na meza za keki kwa umri wowote. Matao ya puto, meza zilizopambwa, na ukumbi ulio tayari."
+    },
+    "corporate": {
+      "name": "Hafla za Kampuni",
+      "desc": "Mikutano, uzinduzi, mahafali, na sherehe za ofisi. Jukwaa safi, muda sahihi, na mpangilio unaofanya chapa yako ionekane vizuri."
+    },
+    "ruracio": {
+      "name": "Ruracio",
+      "desc": "Sherehe za kitamaduni na mpangilio kamili wa kitamaduni. Hema, viti, mapambo, na nafasi iliyopangwa vizuri kwa familia na wageni."
+    },
+    "planning": {
+      "name": "Kupanga Hafla",
+      "desc": "Kupanga kutoka mwanzo hadi mwisho na uratibu wa siku ya hafla. Tunashughulikia ratiba ili wewe uweze kuhudhuria hafla yako."
+    },
+    "decor": {
+      "name": "Mapambo",
+      "desc": "Mapambo ya puto, ishara za kukaribisha, mapambo ya meza, na maua kwa rangi yako, yaliyopangwa kulingana na hisia ya siku."
+    },
+    "tents": {
+      "name": "Hema",
+      "desc": "Hema nyeupe za harusi na hema za hafla zilizowekwa kwa ulinzi wa hali ya hewa, ukubwa wowote. Nafasi iliyofunikwa inayoonekana safi."
+    },
+    "chairs": {
+      "name": "Viti na Nafasi",
+      "desc": "Viti vya Chiavari, viti vya bistro, plastiki, na chaguzi za VIP. Viti vinavyolingana kwa meza kuu, wageni, na ziada."
+    },
+    "tables": {
+      "name": "Meza na Vitambaa",
+      "desc": "Meza za mviringo na za mstatili na vitambaa vya meza. Zimewekwa kwa rangi zinazolingana ili chumba kionekane kama muundo mmoja."
+    },
+    "tableware": {
+      "name": "Vyombo vya Meza",
+      "desc": "Sahani, kisu na uma, glasi, na leso tayari kutumika. Kila mpangilio wa meza hukaguliwa kabla ya wageni kukaa."
+    }
+  },
+  "inventory": {
+    "eyebrow": "Bidhaa zetu",
+    "title": "Hema. Viti. Meza. Vitambaa. Mapambo.",
+    "body": "Kila unachohitaji, tunakileta kwenye ukumbi wako: timu moja, usafirishaji mmoja. Hakuna kufukuza wasambazaji watano, hakuna vitambaa visivyolingana, hakuna viti vinavyokosekana.",
+    "filterAll": "Zote",
+    "bookThis": "Weka hii"
+  },
+  "gallery": {
+    "eyebrow": "Kazi halisi",
+    "title": "Hafla, zimeandaliwa.",
+    "subtitle": "Kutoka harusi na mahafali hadi kampuni na ruracio. Kila picha ni ya hafla tuliyoandaa, sio picha ya hisa.",
+    "cta": "Tazama picha zote",
+    "filterAll": "Zote"
+  },
+  "story": {
+    "eyebrow": "Kiwango chetu",
+    "headline": "Tunakuja na kila kitu. Wewe unahudhuria tu.",
+    "body": "Kutoka kiti cha kwanza hadi kitambaa cha mwisho, tunaleta mpangilio kamili. Hema, viti, vitambaa, vyombo, na mapambo hufika pamoja, huwekwa kwa uangalifu, na huondolewa usiku huo. Timu moja, usafirishaji mmoja, hakuna kufukuza wasambazaji.",
+    "stats": {
+      "1": { "value": "Kote nchini", "label": "Tunahudumia Kenya" },
+      "2": { "value": "Seti kamili", "label": "Hema hadi vyombo" },
+      "3": { "value": "22+", "label": "Hafla zilizokamilishwa" },
+      "4": { "value": "5.0★", "label": "Tathmini ya wateja" }
+    }
+  },
+  "calculator": {
+    "eyebrow": "Makadirio ya haraka",
+    "title": "Panga hafla yako kwa sekunde.",
+    "eventType": "Aina ya hafla",
+    "guests": "Wageni",
+    "chairs": "Viti",
+    "tables": "Meza",
+    "tents": "Hema",
+    "settings": "Mpangilio wa meza",
+    "cta": "Tuma kwa WhatsApp",
+    "types": {
+      "wedding": "Harusi",
+      "birthday": "Siku ya kuzaliwa",
+      "corporate": "Kampuni",
+      "ruracio": "Ruracio",
+      "graduation": "Mahafali",
+      "other": "Nyingine"
+    }
+  },
+  "contact": {
+    "title": "Tuambie kuhusu hafla yako.",
+    "subtitle": "Tarehe, mahali, idadi ya wageni, au wazo tu. Tunachukua kutoka hapo na kujibu na bei halisi.",
+    "phone": "Simu",
+    "phoneAlt": "Nyingine",
+    "whatsapp": "WhatsApp",
+    "coverage": "Eneo",
+    "formTitle": "Tuma ujumbe",
+    "formSubtitle": "Jaza hii na tutafungua WhatsApp na ujumbe wako ukiwa tayari kutuma. Bonyeza moja na inatufikia."
+  },
+  "form": {
+    "name": "Jina lako",
+    "phone": "Nambari ya simu",
+    "email": "Barua pepe (hiari)",
+    "eventType": "Aina ya hafla",
+    "eventTypePlaceholder": "Chagua aina ya hafla",
+    "date": "Tarehe (hiari)",
+    "location": "Mahali (hiari)",
+    "guests": "Idadi ya wageni (hiari)",
+    "message": "Tuambie kuhusu hafla yako",
+    "messagePlaceholder": "mf. Harusi kwa 200 Nakuru, siku ya kuzaliwa kwa 30 Nairobi, ruracio kwa 150...",
+    "submit": "Tuma kwa WhatsApp",
+    "orCall": "Unapendelea kuzungumza? Piga",
+    "sent": "WhatsApp imefunguliwa kwenye kichupo kipya. Bonyeza tuma na tutawasiliana.",
+    "errors": {
+      "name": "Tafadhali ingiza jina lako",
+      "phone": "Tafadhali ingiza nambari sahihi ya simu",
+      "eventType": "Tafadhali chagua aina ya hafla",
+      "message": "Tafadhali tuambie kuhusu hafla yako"
+    },
+    "types": {
+      "wedding": "Harusi",
+      "birthday": "Siku ya kuzaliwa",
+      "corporate": "Hafla ya kampuni",
+      "ruracio": "Ruracio",
+      "graduation": "Mahafali",
+      "other": "Kitu kingine"
+    }
+  },
+  "quote": {
+    "title": "Weka hafla.",
+    "subtitle": "Tuambie kuhusu hafla yako na tutajibu haraka na bei halisi, sio template.",
+    "points": {
+      "1": "Mpangilio kamili, timu moja",
+      "2": "Hema, viti, meza, vitambaa, mapambo",
+      "3": "Harusi, siku za kuzaliwa, kampuni, ruracio",
+      "4": "Kote nchini Kenya"
+    }
+  },
+  "pages": {
+    "services": {
+      "eyebrow": "Tunachofanya",
+      "title": "Kila kipande hafla yako inahitaji.",
+      "subtitle": "Huduma kumi, timu moja. Kila kitu hufika pamoja na kuwekwa kabla ya wageni wako."
+    },
+    "inventory": {
+      "eyebrow": "Tunachokileta",
+      "title": "Hema. Viti. Meza. Vitambaa. Mapambo.",
+      "subtitle": "Kila kitu kwenye magari yetu, tayari kushushwa kwenye ukumbi wako. Chagua kundi na tutoe bei kwa WhatsApp."
+    },
+    "gallery": {
+      "eyebrow": "Hafla halisi",
+      "title": "Zimeandaliwa. Zimepigwa. Zimekamilika.",
+      "subtitle": "Hizi ni hafla tulizoandaa wenyewe, zilizopigwa eneo. Hakuna picha za hisa."
+    },
+    "contact": {
+      "eyebrow": "Wasiliana",
+      "title": "Tuambie kuhusu hafla yako.",
+      "subtitle": "Tarehe, mahali, idadi ya wageni, au wazo tu. Tunajibu haraka na bei halisi."
+    },
+    "quote": {
+      "eyebrow": "Bei ya haraka",
+      "title": "Weka hafla.",
+      "subtitle": "Tuambie kuhusu hafla yako na tutajibu haraka na bei halisi."
+    }
+  },
+  "footer": {
+    "tagline": "Hafla yako, imeandaliwa kikamilifu. Kote Kenya.",
+    "contact": "Wasiliana",
+    "coverage": "Eneo",
+    "follow": "Tufuate",
+    "quickLinks": "Gundua",
+    "rights": "Haki zote zimehifadhiwa.",
+    "madeIn": "Kenya · Kote nchini"
+  }
+}

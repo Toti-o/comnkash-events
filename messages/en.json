@@ -1,0 +1,205 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "inventory": "Inventory",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "book": "Book an event",
+    "call": "Call",
+    "whatsapp": "WhatsApp"
+  },
+  "langPopup": {
+    "title": "Choose your language",
+    "subtitle": "Chagua lugha yako",
+    "english": "English",
+    "swahili": "Kiswahili"
+  },
+  "hero": {
+    "eyebrow": "ComnKash Events Limited · Kenya · Nationwide",
+    "headline": "Your event. Fully set up. Anywhere in Kenya.",
+    "subline": "Weddings, birthdays, corporate events, graduations, and ruracio. Planning, decor, tents, chairs, tables, and linens all under one team, delivered and set up before you arrive.",
+    "ctaBook": "Book on WhatsApp",
+    "ctaWork": "See the work",
+    "trust1": "Weddings",
+    "trust2": "Birthdays",
+    "trust3": "Corporate",
+    "trust4": "Ruracio",
+    "trust5": "Decor & Rentals"
+  },
+  "services": {
+    "title": "What we bring.",
+    "subtitle": "One team. Every piece. Your event, done properly.",
+    "viewAll": "View all services",
+    "bookThis": "Book this on WhatsApp",
+    "weddings": {
+      "name": "Weddings",
+      "desc": "Full planning, decor, tenting, seating, and tableware for the big day. Everything arrives together and is set up before guests walk in."
+    },
+    "birthdays": {
+      "name": "Birthdays",
+      "desc": "Setup, decor, seating, and cake tables for any age. Bright balloon arches, styled tables, and a venue that feels finished."
+    },
+    "corporate": {
+      "name": "Corporate Events",
+      "desc": "Conferences, launches, graduations, and office parties. Clean staging, reliable timing, and setups that make your brand look sharp."
+    },
+    "ruracio": {
+      "name": "Ruracio",
+      "desc": "Traditional ceremonies with a full cultural setup. Tents, seating, decor, and the space arranged properly for family and guests."
+    },
+    "planning": {
+      "name": "Event Planning",
+      "desc": "End-to-end planning and on-the-day coordination. We handle the schedule so you can actually be present at your own event."
+    },
+    "decor": {
+      "name": "Decor",
+      "desc": "Balloon decor, welcome signs, table styling, and flower arrangements in your colours, arranged to match the mood of the day."
+    },
+    "tents": {
+      "name": "Tents",
+      "desc": "White marquees and event tents set up weatherproof, any size. Covered seating that looks clean from the outside in."
+    },
+    "chairs": {
+      "name": "Chairs & Seating",
+      "desc": "Chiavari chairs, bistro chairs, plastic and VIP options. Matched seating for the head table, the guests, and the overflow."
+    },
+    "tables": {
+      "name": "Tables & Linens",
+      "desc": "Round and rectangular tables with tablecloths and overlays. Set in matching colours so the room reads as one design."
+    },
+    "tableware": {
+      "name": "Tableware",
+      "desc": "Plates, cutlery, glassware, and napkins ready to serve. Every place setting checked before guests sit down."
+    }
+  },
+  "inventory": {
+    "eyebrow": "Our inventory",
+    "title": "Tents. Chairs. Tables. Linens. Decor.",
+    "body": "Everything you need, brought to your venue: one team, one delivery. No chasing five suppliers, no mismatched linens, no missing chairs.",
+    "filterAll": "All",
+    "bookThis": "Book this"
+  },
+  "gallery": {
+    "eyebrow": "Real work",
+    "title": "Events, set up.",
+    "subtitle": "From weddings and graduations to corporate and ruracio. Every frame is from an event we set up, not a stock photo.",
+    "cta": "See full gallery",
+    "filterAll": "All"
+  },
+  "story": {
+    "eyebrow": "The standard",
+    "headline": "We arrive with everything. You just show up.",
+    "body": "From the first chair to the last tablecloth, we bring the full setup. Tents, seating, linens, tableware, and decor arrive together, are placed with care, and are cleared the same night. One team, one delivery, zero chasing.",
+    "stats": {
+      "1": { "value": "Nationwide", "label": "Serving all of Kenya" },
+      "2": { "value": "Full set", "label": "Tents to tableware" },
+      "3": { "value": "22+", "label": "Events delivered" },
+      "4": { "value": "5.0★", "label": "Client rating" }
+    }
+  },
+  "calculator": {
+    "eyebrow": "Quick estimate",
+    "title": "Plan your event in seconds.",
+    "eventType": "Event type",
+    "guests": "Guests",
+    "chairs": "Chairs",
+    "tables": "Tables",
+    "tents": "Tents",
+    "settings": "Table settings",
+    "cta": "Send on WhatsApp",
+    "types": {
+      "wedding": "Wedding",
+      "birthday": "Birthday",
+      "corporate": "Corporate",
+      "ruracio": "Ruracio",
+      "graduation": "Graduation",
+      "other": "Other"
+    }
+  },
+  "contact": {
+    "title": "Tell us about your event.",
+    "subtitle": "Date, place, guest count, or just the idea. We take it from there and reply with a real quote.",
+    "phone": "Phone",
+    "phoneAlt": "Alternative",
+    "whatsapp": "WhatsApp",
+    "coverage": "Coverage",
+    "formTitle": "Send a message",
+    "formSubtitle": "Fill this out and we'll open WhatsApp with your message ready to send. One tap and it's with us."
+  },
+  "form": {
+    "name": "Your name",
+    "phone": "Phone number",
+    "email": "Email (optional)",
+    "eventType": "Event type",
+    "eventTypePlaceholder": "Pick an event type",
+    "date": "Date (optional)",
+    "location": "Location (optional)",
+    "guests": "Guest count (optional)",
+    "message": "Tell us about your event",
+    "messagePlaceholder": "e.g. Wedding for 200 in Nakuru, birthday for 30 in Nairobi, ruracio for 150...",
+    "submit": "Send on WhatsApp",
+    "orCall": "Prefer to talk? Call",
+    "sent": "WhatsApp opened in a new tab. Hit send and we'll be in touch.",
+    "errors": {
+      "name": "Please enter your name",
+      "phone": "Please enter a valid phone number",
+      "eventType": "Please pick an event type",
+      "message": "Please tell us about your event"
+    },
+    "types": {
+      "wedding": "Wedding",
+      "birthday": "Birthday",
+      "corporate": "Corporate event",
+      "ruracio": "Ruracio",
+      "graduation": "Graduation",
+      "other": "Something else"
+    }
+  },
+  "quote": {
+    "title": "Book an event.",
+    "subtitle": "Tell us about your event and we'll reply quickly with a real quote, not a template.",
+    "points": {
+      "1": "Full setup, one team",
+      "2": "Tents, chairs, tables, linens, decor",
+      "3": "Weddings, birthdays, corporate, ruracio",
+      "4": "Available nationwide in Kenya"
+    }
+  },
+  "pages": {
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Every piece your event needs.",
+      "subtitle": "Ten services, one team. Everything arrives together and is set up before your guests do."
+    },
+    "inventory": {
+      "eyebrow": "What we bring",
+      "title": "Tents. Chairs. Tables. Linens. Decor.",
+      "subtitle": "Every item on our vans, ready to drop at your venue. Pick a category and we'll quote it on WhatsApp."
+    },
+    "gallery": {
+      "eyebrow": "Real events",
+      "title": "Set up. Photographed. Delivered.",
+      "subtitle": "These are events we set up ourselves, shot on location. No stock photos, no borrowed shots."
+    },
+    "contact": {
+      "eyebrow": "Get in touch",
+      "title": "Tell us about your event.",
+      "subtitle": "Date, place, guest count, or just the idea. We reply quickly with a real quote."
+    },
+    "quote": {
+      "eyebrow": "Fast quote",
+      "title": "Book an event.",
+      "subtitle": "Tell us about your event and we'll reply quickly with a real quote."
+    }
+  },
+  "footer": {
+    "tagline": "Your event, fully set up. Anywhere in Kenya.",
+    "contact": "Contact",
+    "coverage": "Coverage",
+    "follow": "Follow us",
+    "quickLinks": "Explore",
+    "rights": "All rights reserved.",
+    "madeIn": "Kenya · Available Nationwide"
+  }
+}
