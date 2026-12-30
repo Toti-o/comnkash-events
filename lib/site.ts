@@ -10,8 +10,8 @@ export const site = {
   whatsappAlt: "https://wa.me/254743869078",
   coverage: "Kenya · Available Nationwide",
   socials: {
-    tiktok: "https://www.tiktok.com/@comnkashkevents",
-    instagram: "https://www.instagram.com/comnkashkevents",
+    tiktok: "https://www.tiktok.com/@comnkashevents",
+    instagram: "https://www.instagram.com/comnkashevents/",
   },
   rating: { score: 5.0, count: 5, source: "TikTok" },
   services: [
